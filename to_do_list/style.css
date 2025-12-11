@@ -1,0 +1,73 @@
+.global {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    background-color: rgb(45, 5, 45);
+    
+} 
+.center-div {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(178, 128, 178);
+    color:rgb(45, 5, 45);
+    border-radius: 30px;
+    border: transparent;
+    margin: 30px 50px;
+}
+button {
+    width: 50px;
+    height: 50px;
+    margin: auto 15px;
+    border: transparent;
+    border-radius: 30px;
+    background-color: rgb(178, 128, 178);
+}
+
+.header {
+    display: flex;
+    background-color: rgb(221, 189, 221);
+    justify-content: space-around;
+    border-radius: 30px;
+    border: transparent; 
+    margin: 10px 30px;
+}
+#tasks-table {
+    padding:12px 30px;
+
+}
+.task {
+    display: flex;
+    justify-content: space-between;
+    background-color:rgb(221, 189, 221);
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 25px;
+    border:transparent;
+}
+#tasks-table .task_infos {
+    margin-right: 50px;
+
+}
+#tasks-table button {
+    background-color: rgb(221, 189, 221);
+
+}
+.task_actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.done {
+    display: flex;
+    justify-content: space-between;
+    background-color:rgb(174, 227, 202);
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 25px;
+    border:transparent;
+
+}
